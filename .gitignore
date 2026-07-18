@@ -1,0 +1,13 @@
+training/
+.training/
+# Python cache files
+_pycache_/
+*.pyc
+*.pyo
+# VS Code settings
+.vscode/
+# Environment variables
+.env
+# Operating system files
+.DS_Store
+Thumbs.db
