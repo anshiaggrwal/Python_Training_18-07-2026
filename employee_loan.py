@@ -53,7 +53,7 @@ if applicants_age >= 21 and applicants_age <= 58:
             elif monthly_salary >= 40000 and monthly_salary <= 59999:
                 max_loan_amount = 500000
                 print(f"Applicant Name: {applicant_name}")
-                print("Loan Application Status: Eligible")
+                print("Loan Application Status: Eligible")  
                 print(f"Maximum Loan Amount: ₹{max_loan_amount}")
             elif monthly_salary >= 60000 and monthly_salary <= 99999:
                 max_loan_amount = 1000000
